@@ -14,7 +14,7 @@ function Navbar() {
   return (
     <nav className="navbar">
       <Link to="/" className="navbar-brand">
-        Aplikasi Catatan
+        HALAMAN CATATAN
       </Link>
       <div className="navbar-links">
         {isLoggedIn ? (
